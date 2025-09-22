@@ -1,0 +1,16 @@
+set window-title-home-tilde true
+set selection-clipboard clipboard
+map i recolor
+
+set statusbar-fg "#dcdccc"
+set statusbar-bg "#1f1f1f"
+
+# set highlight-active-color "#457598"
+# set highlight-color "#458588"
+set highlight-active-color rgba(69,133,136,0.5)
+set highlight-color rgba(69,117,152,0.5)
+set highlight-fg "#ffffff"
+
+set recolor-darkcolor "#dcdccc"
+set recolor-lightcolor "#1f1f1f"
+set recolor true
